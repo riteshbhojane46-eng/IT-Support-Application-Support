@@ -109,9 +109,9 @@ This is a simulated IT Support training incident. Actual findings, command outpu
 ## Prepared By
 **Name:** Ritesh Bhojane
 
-**Project:** IT Support & Application Support Practical Lab
+**Project:** IT Support & Application Support  Lab
 
-**Role:** Aspiring IT Support / Application Support Engineer
+**Role:**  IT Support / Application Support Engineer
 
 **Purpose:** Hands-on troubleshooting practice, incident documentation, root cause analysis, and technical skill development.
 

@@ -90,3 +90,14 @@ The system performance will be checked again after the corrective action.
 Investigation in Progress.
 
 **Note:** This is a simulated training incident. Technical findings and resolution will be added after practical investigation.
+
+Prepared By
+Name: Ritesh Bhojane
+
+Project: IT Support & Application Support Lab
+
+Role: IT Support / Application Support Engineer
+
+Purpose: Hands-on troubleshooting practice, incident documentation, root cause analysis, and technical skill development.
+
+Note: This project contains simulated IT support scenarios created for learning and portfolio demonstration.
